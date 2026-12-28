@@ -1,0 +1,7 @@
+sample_id,variance,skewness,curtosis,entropy,class,euclidean_distance,rank,in_top3,k3_vote_result
+Mẫu mới (Test #385),2.3718,7.4908,0.016,-1.7414,0,0.0,0,Query,Bỏ phiếu k=3 -> Lớp 1
+Train #724,5.1213,8.5565,-3.3917,-1.5474,0,4.5106,1,Có,Dự đoán: Lớp 1 (thực tế: Lớp 0)
+Train #857,1.296,4.2855,-4.8457,-2.9013,1,6.0343,2,Có,Dự đoán: Lớp 1 (thực tế: Lớp 0)
+Train #1041,0.2733,4.8773,-4.9194,-5.8198,1,7.2267,3,Có,Dự đoán: Lớp 1 (thực tế: Lớp 0)
+Train #547,3.4647,-3.9172,3.9746,0.3612,0,12.3056,4,Không,Dự đoán: Lớp 1 (thực tế: Lớp 0)
+Train #496,3.3756,-4.0951,4.367,1.0698,0,12.7309,5,Không,Dự đoán: Lớp 1 (thực tế: Lớp 0)
